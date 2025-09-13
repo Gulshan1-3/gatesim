@@ -42,7 +42,7 @@ class XNOR:public Logics{
             out->value = Signal::TRUE;
         }
         else{
-            out->value = Signal::TRUE;
+            out->value = Signal::FALSE;
         }
     }
 };
